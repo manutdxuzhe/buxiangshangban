@@ -63,14 +63,14 @@
 
 ## 怎么装 / 怎么用
 
-**装：最简单的一招 —— 把这个 `zheshifu-不想上班诊断室.zip` 直接丢给 AI Agent，让它帮你装。**
+**装：最简单的一招 —— 把 Release 里下载的 `buxiangshangban-skill.zip` 直接丢给 AI Agent，让它帮你装。**
 
 一句话就够：「帮我把这个 skill 装到 skills 目录里。」
 
 已在 **WorkBuddy / Trae / 豆包 / Codex** 上实测通过，其它 Agent 同理。
 
 想自己动手也行：
-1. 解压 `zheshifu-不想上班诊断室.zip`
+1. 解压 `buxiangshangban-skill.zip`
 2. 把里面的 `zheshifu-不想上班诊断室` 文件夹整个放进 `C:\Users\你的用户名\.workbuddy\skills\`
 3. 重启 Agent，就生效了
 
