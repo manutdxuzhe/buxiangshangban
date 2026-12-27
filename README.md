@@ -1,7 +1,5 @@
 # 不想上班诊断室 · 一个帮你算清「走不走」的 AI 问诊 Skill
 
-> 适用于 **WorkBuddy / Trae work / 豆包工作 / Codex** 等支持 Skill 的 AI 客户端
-
 每天睁眼就**不想上班**？纠结了半年「要不要辞职」**「想走不敢走」**？面临「拿赔偿走人」VS「降薪续签」的**艰难选择**？
 
 这个 skill 不是辞职测试，不是填表打分，**不替你决定走还是留**，而是通过一次一次地问诊、反复地聊，帮你把「走不走」**这笔账算清楚**——一直问到你真正想明白。
@@ -29,8 +27,9 @@
 
 ## 怎么装
 
+把下载的 zip 直接丢给任意 AI Agent，说一句「帮我把这个 skill 装到 skills 目录里」，它会自己解开并装好。
 
-**先下载**本仓库（点右上角 `Code → Download ZIP`，或 `git clone`），解压后把里面的 `zheshifu-不想上班诊断室` 文件夹整个丢给任意 AI Agent，说「帮我把这个 skill 装到 skills 目录里」，它会自己搞定。WorkBuddy / Trae / 豆包 / Codex 均已验证可用。
+zip 从哪来：点右上角 `Code → Download ZIP`，或到 **Releases** 下 `buxiangshangban-skill.zip`。
 
 
 ---
@@ -57,7 +56,6 @@
 研究育儿和搞钱
 
 - 抖音 /小红书/视频号：喆师傅
-- 微信：zhesifu
 
 
 如果这个 skill 帮到了你，点个 Star ⭐ 或转发给同样纠结的朋友，就是对我最大的支持。
