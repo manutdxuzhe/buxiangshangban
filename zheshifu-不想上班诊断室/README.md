@@ -67,8 +67,6 @@
 
 一句话就够：「帮我把这个 skill 装到 skills 目录里。」
 
-已在 **WorkBuddy / Trae / 豆包 / Codex** 上实测通过，其它 Agent 同理。
-
 想自己动手也行：
 1. 解压 `buxiangshangban-skill.zip`
 2. 把里面的 `zheshifu-不想上班诊断室` 文件夹整个放进 `C:\Users\你的用户名\.workbuddy\skills\`
@@ -95,7 +93,6 @@
 ## 找到我
 
 - **抖音 / 小红书 / 视频号：喆师傅**
-- **微信：zhesifu**
 
 我会拿这个诊断室去拆真实的"走不走"案例，一起把"普通人怎么自主地活"这件事想明白。
 
